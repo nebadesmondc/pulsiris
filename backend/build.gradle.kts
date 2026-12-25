@@ -1,6 +1,6 @@
 plugins {
 	java
-	id("org.springframework.boot") version "4.1.2"
+	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
 }
 
@@ -21,7 +21,7 @@ repositories {
 
 extra["springModulithVersion"] = "2.1.1"
 val mapstructVersion = "1.6.3"
-val shedlockVersion = "7.10.1"
+val shedlockVersion = "7.12.0"
 
 dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-actuator")
@@ -31,8 +31,8 @@ dependencies {
 	implementation("org.flywaydb:flyway-database-postgresql")
 	implementation("org.springframework.modulith:spring-modulith-starter-core")
 	implementation("org.springframework.modulith:spring-modulith-starter-jpa")
-	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
-	implementation("com.fasterxml.uuid:java-uuid-generator:5.1.0")
+	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.0")
+	implementation("com.fasterxml.uuid:java-uuid-generator:5.2.0")
 	implementation("net.javacrumbs.shedlock:shedlock-spring:$shedlockVersion")
 	implementation("net.javacrumbs.shedlock:shedlock-provider-jdbc-template:$shedlockVersion")
 	implementation("org.mapstruct:mapstruct:$mapstructVersion")
@@ -50,7 +50,7 @@ dependencies {
 	testImplementation("org.springframework.modulith:spring-modulith-starter-test")
 	testImplementation("org.testcontainers:testcontainers-junit-jupiter")
 	testImplementation("org.testcontainers:testcontainers-postgresql")
-	testImplementation("org.wiremock:wiremock-standalone:3.13.2")
+	testImplementation("org.wiremock:wiremock-standalone:3.13.3")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
